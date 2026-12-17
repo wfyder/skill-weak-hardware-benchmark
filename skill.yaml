@@ -1,0 +1,5 @@
+name: weak_hardware_benchmark
+title: Benchmark em hardware fraco
+description: Medir latência, vazão e erro de um sistema em hardware fraco ou comum, com número registrado e contexto, para provar capacidade ou decidir arquitetura sem se enganar.
+category: "Work and knowledge"
+include_in_prompt: true
